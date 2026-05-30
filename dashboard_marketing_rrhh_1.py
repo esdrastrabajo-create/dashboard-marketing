@@ -243,4 +243,7 @@ def actualizar_dashboard(anio, industria, tamano):
     return total, tasa, seg, nuevos, perdidos, fig_canales(dff), fig_pipeline(dff), fig_tendencia(dff), fig_tabla(dff)
 
 if __name__ == "__main__":
-    app.run(debug=True, port=8050)
+    app.run(debug=False, port=8050)
+
+    app = Dash(__name__)
+server = app.server # <-- AÑADE ESTA LÍNEA JUSTO DEBAJO DE CREAR LA APP
